@@ -1,0 +1,10 @@
+{
+  "id": "blockwise",
+  "name": "Blockwise",
+  "version": "0.1.0",
+  "minAppVersion": "1.8.0",
+  "description": "Notion-style blocks and formatting, global variables and lists, undo/redo, and Google Drive backups.",
+  "author": "tryidoit",
+  "authorUrl": "https://github.com/tryidoit",
+  "isDesktopOnly": false
+}
